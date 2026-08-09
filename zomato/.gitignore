@@ -1,0 +1,10 @@
+@"
+airflow/logs/
+airflow/*.pid
+airflow/*.cfg-generated
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+"@ | Out-File -Encoding utf8 .gitignore

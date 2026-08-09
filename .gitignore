@@ -1,0 +1,22 @@
+﻿# Virtual environments & Python cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Airflow logs
+airflow/logs/
+logs/
+
+# Large Data files (both uppercase and lowercase)
+Data/
+data/
+*.csv
+*.parquet
+
+# Secrets & Configs
+.env
+*.env
+zomato/profiles.yml
+zomato/target/
+zomato/dbt_packages/

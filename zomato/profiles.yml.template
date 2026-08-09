@@ -1,0 +1,26 @@
+# Zomato dbt profile for Snowflake
+# INSTRUCTIONS:
+#   1. Fill in your real Snowflake connection values below.
+#   2. Copy this file to: C:\Users\Asus\.dbt\profiles.yml
+#      (PowerShell:  Copy-Item .\profiles.yml.template "$env:USERPROFILE\.dbt\profiles.yml")
+#   3. Ensure the RAW schema/tables exist (loaded from S3 via Snowflake STAGE / COPY INTO).
+#   4. Run:  python -m dbt.cli.main run --select staging --project-dir zomato
+
+zomato:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: <YOUR_SNOWFLAKE_ACCOUNT>          # e.g. xy12345.us-east-1
+      user: <YOUR_SNOWFLAKE_USER>
+      password: <YOUR_SNOWFLAKE_PASSWORD>
+      role: <YOUR_SNOWFLAKE_ROLE>                # e.g. ACCOUNTADMIN or a custom role
+      database: ZOMATO
+      warehouse: <YOUR_SNOWFLAKE_WAREHOUSE>      # e.g. COMPUTE_WH
+      schema: PUBLIC
+      threads: 4
+      client_session_keep_alive: False
+      connect_retries: 1
+      connect_timeout: 10
+      retry_on_database_errors: False
+      retry_all: False
