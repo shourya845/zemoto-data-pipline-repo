@@ -55,7 +55,7 @@ Python · Pandas · Amazon S3 · Snowflake · dbt (dbt-snowflake) · Apache Airf
                      │          raw/<table>/           │
                      └─────────────┬───────────────────┘
                                    │
-                      Storage Integration + IAM Role
+                           Storage Integration
                                    │
                                    ▼
                      ┌─────────────────────────────────┐
